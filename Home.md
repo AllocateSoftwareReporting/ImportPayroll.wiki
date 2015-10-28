@@ -1,1 +1,3 @@
-Welcome to the ImportPayroll wiki!
+> Building a new report
+> Formatting Guide
+> Knowledge Base
